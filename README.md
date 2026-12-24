@@ -5,9 +5,13 @@ I take data from raw sources to interactive dashboards: extracting it, cleaning 
 
 ## What I do
 **1. Extract:** collect data from databases, Excel/CSV files and APIs
+
 **2. Transform:** clean, validate and combine it using SQL and Power Query
+
 **3. Model:** build relationships, star schemas and measures (DAX)
+
 **4. Visualize:** design interactive dashboards in Power BI and Tableau
+
 **5. Explain:** show KPIs, trends and breakdowns, with filters and drill-downs
 
 ## Workflow
