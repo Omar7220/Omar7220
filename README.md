@@ -16,8 +16,4 @@ Data sources → ETL → Data model → Dashboard → Insights
 ## Tools
 · Excel · Python · R · Power BI · DAX · Power Query · Tableau · SQL Server  
 
-## Featured projects
-- [Supply Chain Dashboard](https://github.com/Omar7220/Supply-Chain-Dashboard-PowerBI): sales, shipping and product KPIs
-- [Amazon Sales Dashboard](https://github.com/Omar7220/Amazon-Dashboard-using-Power-Pi): product and geographic performance
-
 📫 Let's work together: [omargomaa722000@gmail.com]
