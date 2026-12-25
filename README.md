@@ -24,8 +24,9 @@ I deliver business solutions and end-to-end data solutions, from extracting and 
 Data sources → ETL → Data model → Dashboard → Insights
 
 ## Tools
-· Excel · Python · R · Power BI · DAX · Power Query · Tableau · SQL Server  
+Power BI · Tableau · Excel · Python · R · DAX · Power Query· SQL Server  
 
 ## Contact
 📫 **Email:** [omargomaa722000@gmail.com](mailto:your-email@example.com)
-💼 **LinkedIn:** [omar-gomaa72](https://www.linkedin.com/in/your-username)
+
+💼 **LinkedIn:** [omargomaa722](https://www.linkedin.com/in/your-username)
