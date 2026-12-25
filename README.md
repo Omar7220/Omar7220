@@ -3,6 +3,12 @@
 
 I take data from raw sources to interactive dashboards: extracting it, cleaning and modelling it, and turning it into insights people can act on.
 
+## Experience
+- **Teleperformance** | Current
+- **Huawei** | 3 years
+
+I deliver business solutions and end-to-end data solutions, from extracting and cleaning data to modelling it and presenting insights in interactive dashboards. Working across different data domains at international companies has given me solid knowledge of customer experience (CX) and user experience (UX), so what I build answers real business questions and is easy to use.
+
 ## What I do
 **1. Extract:** collect data from databases, Excel/CSV files and APIs
 
