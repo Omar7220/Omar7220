@@ -27,6 +27,6 @@ Data sources → ETL → Data model → Dashboard → Insights
 Power BI · Tableau · Excel · Python · R · DAX · Power Query· SQL Server  
 
 ## Contact
-📫 **Email:** [omargomaa722000@gmail.com](mailto:your-email@example.com)
+💼 **LinkedIn:** [Omar Gomaa](https://www.linkedin.com/in/omar-gomaa72/)
 
-💼 **LinkedIn:** [omar-gomaa72](https://www.linkedin.com/in/your-username)
+📫 **Email:** [omargomaa722000@gmail.com](mailto:omargomaa722000@gmail.com)
