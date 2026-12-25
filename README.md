@@ -29,4 +29,4 @@ Power BI · Tableau · Excel · Python · R · DAX · Power Query· SQL Server
 ## Contact
 📫 **Email:** [omargomaa722000@gmail.com](mailto:your-email@example.com)
 
-💼 **LinkedIn:** [omargomaa722](https://www.linkedin.com/in/your-username)
+💼 **LinkedIn:** [linkedin.com/in/omar-gomaa72](https://www.linkedin.com/in/your-username)
